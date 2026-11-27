@@ -1,0 +1,2 @@
+# Optional: speech-to-text. Large download (PyTorch). Install only if you want Transcribe.
+openai-whisper
